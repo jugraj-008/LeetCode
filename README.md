@@ -102,6 +102,7 @@ This repository helps me:
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/jugraj-008/LeetCode/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/jugraj-008/LeetCode/tree/master/0047-permutations-ii) |
 | [0268-missing-number](https://github.com/jugraj-008/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/jugraj-008/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -119,6 +120,7 @@ This repository helps me:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/jugraj-008/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0018-4sum](https://github.com/jugraj-008/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jugraj-008/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/jugraj-008/LeetCode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/jugraj-008/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
@@ -254,6 +256,7 @@ This repository helps me:
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/jugraj-008/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jugraj-008/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jugraj-008/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/jugraj-008/LeetCode/tree/master/0031-next-permutation) |
