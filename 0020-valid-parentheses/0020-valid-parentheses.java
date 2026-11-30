@@ -14,7 +14,7 @@ class Solution {
                 st.push('}');
             }
             //Closing bracket → Pop and compare.
-            else{ 
+            else if(ch == ']' || ch == '}' || ch == ')'){ 
                 if(st.isEmpty() || ch != st.pop()){
                 return false;
             }
