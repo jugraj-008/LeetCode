@@ -388,6 +388,7 @@ This repository helps me:
 | [0145-binary-tree-postorder-traversal](https://github.com/jugraj-008/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/jugraj-008/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/jugraj-008/LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -427,6 +428,7 @@ This repository helps me:
 | [0145-binary-tree-postorder-traversal](https://github.com/jugraj-008/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/jugraj-008/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/jugraj-008/LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Linked List
 |  |
 | ------- |
