@@ -360,6 +360,7 @@ This repository helps me:
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jugraj-008/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -393,6 +394,7 @@ This repository helps me:
 | [0404-sum-of-left-leaves](https://github.com/jugraj-008/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/jugraj-008/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jugraj-008/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
@@ -448,6 +450,7 @@ This repository helps me:
 | [0404-sum-of-left-leaves](https://github.com/jugraj-008/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/jugraj-008/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jugraj-008/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Linked List
@@ -465,6 +468,7 @@ This repository helps me:
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jugraj-008/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/jugraj-008/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/jugraj-008/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -511,4 +515,12 @@ This repository helps me:
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/jugraj-008/LeetCode/tree/master/0207-course-schedule) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
