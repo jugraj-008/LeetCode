@@ -392,6 +392,7 @@ This repository helps me:
 | [0404-sum-of-left-leaves](https://github.com/jugraj-008/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/jugraj-008/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -409,6 +410,7 @@ This repository helps me:
 | [0841-keys-and-rooms](https://github.com/jugraj-008/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/jugraj-008/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -442,6 +444,7 @@ This repository helps me:
 | [0404-sum-of-left-leaves](https://github.com/jugraj-008/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/jugraj-008/LeetCode/tree/master/0617-merge-two-binary-trees) |
 | [0993-cousins-in-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/0993-cousins-in-binary-tree) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/jugraj-008/LeetCode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Linked List
 |  |
 | ------- |
