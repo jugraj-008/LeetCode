@@ -22,11 +22,11 @@ class Solution {
         
     }
     public int Height(TreeNode root){
-        if(root == null) return -1;
+        if(root == null) return 0;
         int leftHeight = Height(root.left);
         int rightHeight = Height(root.right);
         
-        diameter = Math.max(diameter , leftHeight+rightHeight+2);
+        diameter = Math.max(diameter , leftHeight+rightHeight);
         return 1+Math.max(leftHeight , rightHeight);
 
     }
