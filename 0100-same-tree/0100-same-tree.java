@@ -14,11 +14,18 @@
  * }
  */
 class Solution {
-    public boolean isSameTree(TreeNode p, TreeNode q) {
-        if(p == null && q == null) return true;
-
-        if(p == null || q == null) return false;
-
-        return (p.val == q.val) && isSameTree(p.left, q.left) && isSameTree(p.right, q.right);
+    public boolean isSameTree(TreeNode t1, TreeNode t2) {
+        if(t1 == null && t2== null) return true;
+        if(t1 == null || t2 == null) return false;
+        if(t1.val != t2.val){
+            return false;
+        }
+        boolean leftHeight = isSameTree(t1.left , t2.left);
+        boolean rightHeight = isSameTree(t1.right , t2.right);
+        if(leftHeight == true && rightHeight == true){
+            return true;
+        
+        }
+        else return false;        
     }
 }
