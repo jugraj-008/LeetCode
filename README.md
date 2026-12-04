@@ -85,6 +85,7 @@ This repository helps me:
 | [1980-find-unique-binary-string](https://github.com/jugraj-008/LeetCode/tree/master/1980-find-unique-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jugraj-008/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3275-minimum-number-of-pushes-to-type-word-i](https://github.com/jugraj-008/LeetCode/tree/master/3275-minimum-number-of-pushes-to-type-word-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/jugraj-008/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -272,6 +273,7 @@ This repository helps me:
 | [1089-duplicate-zeros](https://github.com/jugraj-008/LeetCode/tree/master/1089-duplicate-zeros) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/jugraj-008/LeetCode/tree/master/1798-max-number-of-k-sum-pairs) |
 | [1894-merge-strings-alternately](https://github.com/jugraj-008/LeetCode/tree/master/1894-merge-strings-alternately) |
+| [3884-first-matching-character-from-both-ends](https://github.com/jugraj-008/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
