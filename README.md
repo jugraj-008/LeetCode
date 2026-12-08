@@ -149,6 +149,7 @@ This repository helps me:
 | [0213-house-robber-ii](https://github.com/jugraj-008/LeetCode/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/jugraj-008/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/jugraj-008/LeetCode/tree/master/0268-missing-number) |
+| [0303-range-sum-query-immutable](https://github.com/jugraj-008/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0312-burst-balloons](https://github.com/jugraj-008/LeetCode/tree/master/0312-burst-balloons) |
 | [0334-increasing-triplet-subsequence](https://github.com/jugraj-008/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/jugraj-008/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -342,6 +343,7 @@ This repository helps me:
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/jugraj-008/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/jugraj-008/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1833-find-the-highest-altitude](https://github.com/jugraj-008/LeetCode/tree/master/1833-find-the-highest-altitude) |
 ## Longest Increasing Subsequence
 |  |
@@ -548,6 +550,7 @@ This repository helps me:
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/jugraj-008/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jugraj-008/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
