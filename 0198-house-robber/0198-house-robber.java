@@ -7,9 +7,7 @@ class Solution {
         for (int money : nums) {
             int take = money + prev2;
             int skip = prev1;
-
             int curr = Math.max(take, skip);
-
             prev2 = prev1;
             prev1 = curr;
         }
