@@ -1,18 +1,23 @@
 class NumArray {
-    int[] nums;
+    int[] prefix;
 
     public NumArray(int[] nums) {
-        this.nums = nums;
+        prefix = new int[nums.length];
+        prefix[0] = nums[0];
+        for(int i=1 ; i<nums.length ; i++){
+            prefix[i] = prefix[i-1] + nums[i];
+        }
+
+        
     }
     
     public int sumRange(int left, int right) {
-        // we have to find the sum of the elements.
-        int sum =0;
-        for(int i = left ; i<= right ; i++){
-            sum = sum+nums[i];
+        if(left == 0){
+            return prefix[right];
         }
-        return sum;
-
+        else{
+            return prefix[right] - prefix[left-1];
+        }
         
     }
 }
