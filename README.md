@@ -164,6 +164,7 @@ This repository helps me:
 | [0682-baseball-game](https://github.com/jugraj-008/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/jugraj-008/LeetCode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/jugraj-008/LeetCode/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/jugraj-008/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0917-boats-to-save-people](https://github.com/jugraj-008/LeetCode/tree/master/0917-boats-to-save-people) |
 | [0929-unique-email-addresses](https://github.com/jugraj-008/LeetCode/tree/master/0929-unique-email-addresses) |
 | [1089-duplicate-zeros](https://github.com/jugraj-008/LeetCode/tree/master/1089-duplicate-zeros) |
@@ -297,6 +298,7 @@ This repository helps me:
 | [0198-house-robber](https://github.com/jugraj-008/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jugraj-008/LeetCode/tree/master/0213-house-robber-ii) |
 | [0312-burst-balloons](https://github.com/jugraj-008/LeetCode/tree/master/0312-burst-balloons) |
+| [0746-min-cost-climbing-stairs](https://github.com/jugraj-008/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/jugraj-008/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Timsort
 |  |
