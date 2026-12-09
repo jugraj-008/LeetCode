@@ -161,6 +161,7 @@ This repository helps me:
 | [0605-can-place-flowers](https://github.com/jugraj-008/LeetCode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jugraj-008/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/jugraj-008/LeetCode/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/jugraj-008/LeetCode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/jugraj-008/LeetCode/tree/master/0733-flood-fill) |
 | [0917-boats-to-save-people](https://github.com/jugraj-008/LeetCode/tree/master/0917-boats-to-save-people) |
 | [0929-unique-email-addresses](https://github.com/jugraj-008/LeetCode/tree/master/0929-unique-email-addresses) |
@@ -183,6 +184,7 @@ This repository helps me:
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jugraj-008/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/jugraj-008/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/jugraj-008/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0704-binary-search](https://github.com/jugraj-008/LeetCode/tree/master/0704-binary-search) |
 ## Simulation
 |  |
 | ------- |
